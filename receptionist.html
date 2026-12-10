@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Receptionist Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+    <div class="container">
+        <h1>Receptionist Dashboard</h1>
+        <div class="dashboard">
+            <a href="rooms.html?action=add" data-target="rooms">Add Room</a>
+            <a href="rooms.html?action=search" data-target="rooms">Search Rooms</a>
+            <a href="guests.html?action=add" data-target="guests">Add Guest</a>
+            <a href="guests.html?action=search" data-target="guests">Search Guests</a>
+            <a href="bookings.html?action=add" data-target="bookings">Add Booking</a>
+            <a href="bookings.html?action=search" data-target="bookings">Search Bookings</a>
+            <a href="services.html?action=add" data-target="services">Add Service</a>
+            <a href="services.html?action=search" data-target="services">Search Services</a>
+            <a href="payments.html?action=add" data-target="payments">Add Payment</a>
+            <a href="payments.html?action=search" data-target="payments">Search Payments</a>
+            <a href="report.html" data-target="report">Printable Report</a>
+        </div>
+        <h3>Totals</h3>
+        <ul>
+            <li>Rooms: <span id="totalRooms">0</span></li>
+            <li>Guests: <span id="totalGuests">0</span></li>
+            <li>Bookings: <span id="totalBookings">0</span></li>
+            <li>Total Payments: <span id="totalPayments">$0.00</span></li>
+        </ul>
+        <button onclick="location.href='index.html'">Logout</button>
+    </div>
+    <script src="js/app.js"></script>
+    <script>loadDashboard();</script>
+</body>
+</html>

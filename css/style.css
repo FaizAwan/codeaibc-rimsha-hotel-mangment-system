@@ -1,0 +1,75 @@
+/* Basic reset */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+body{background:#f4f4f4;color:#333;line-height:1.6;}
+.container{max-width:480px;margin:40px auto;background:#fff;padding:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.1);}
+h1{text-align:center;margin-bottom:20px;color:#2c3e50;}
+label{display:block;margin-top:10px;font-weight:bold;}
+input,select,button{width:100%;padding:10px;margin-top:5px;border:1px solid #ccc;border-radius:4px;}
+button{background:#27ae60;color:#fff;border:none;cursor:pointer;margin-top:15px;}
+button:hover{background:#219150;}
+.note{margin-top:20px;font-size:0.9em;color:#555;text-align:center;}
+/* Dashboard layout */
+.dashboard{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:20px;}
+.dashboard a{display:block;background:#3498db;color:#fff;text-align:center;padding:10px;border-radius:4px;text-decoration:none;}
+.dashboard a:hover{background:#2980b9;}
+/* Tables */
+table{width:100%;border-collapse:collapse;margin-top:10px;}
+th,td{border:1px solid #ddd;padding:8px;text-align:left;}
+th{background:#f0f0f0;}
+/* Mobile friendly */
+@media (max-width:500px){
+    .container{margin:10px;padding:15px;}
+}
+
+/* ---------- Home / Landing page ---------- */
+.home-page{background:#fff;}
+.home-nav{background:#2c3e50;color:#fff;position:sticky;top:0;z-index:10;}
+.home-nav-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;flex-wrap:wrap;gap:10px;}
+.home-nav .brand{color:#fff;font-size:1.3em;font-weight:bold;text-decoration:none;}
+.home-nav nav{display:flex;gap:16px;flex-wrap:wrap;}
+.home-nav nav a{color:#ecf0f1;text-decoration:none;}
+.home-nav nav a:hover{color:#27ae60;}
+.home-nav .nav-login{background:#27ae60;padding:6px 14px;border-radius:4px;color:#fff;}
+.home-nav .nav-login:hover{background:#219150;color:#fff;}
+
+.hero{background:linear-gradient(135deg,#2c3e50,#3498db);color:#fff;padding:90px 20px;text-align:center;}
+.hero h1{color:#fff;font-size:2.4em;margin-bottom:15px;}
+.hero p{max-width:600px;margin:0 auto 25px;font-size:1.1em;}
+.hero-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+
+.btn{display:inline-block;padding:11px 22px;border-radius:4px;text-decoration:none;font-weight:bold;border:2px solid transparent;}
+.btn-primary{background:#27ae60;color:#fff;}
+.btn-primary:hover{background:#219150;}
+.btn-outline{border-color:#fff;color:#fff;}
+.btn-outline:hover{background:#fff;color:#2c3e50;}
+.btn-small{padding:7px 14px;background:#3498db;color:#fff;font-size:0.9em;margin-top:10px;}
+.btn-small:hover{background:#2980b9;}
+
+.section{max-width:1100px;margin:0 auto;padding:60px 20px;}
+.section-alt{background:#f7f9fb;max-width:none;}
+.section-alt > *{max-width:1100px;margin-left:auto;margin-right:auto;}
+.section-title{text-align:center;font-size:2em;color:#2c3e50;margin-bottom:35px;}
+
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.feature-card{background:#fff;padding:25px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.08);text-align:center;}
+.feature-card h3{color:#2c3e50;margin:10px 0;}
+.feature-icon{font-size:2.2em;}
+
+.room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.room-card{background:#fff;padding:25px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.08);}
+.room-card h3{color:#2c3e50;margin-bottom:8px;}
+.room-card .price{color:#27ae60;font-weight:bold;margin-top:8px;}
+
+.service-list{list-style:none;max-width:600px;margin:0 auto;}
+.service-list li{background:#fff;padding:14px 18px;margin-bottom:10px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,0.08);font-size:1.05em;}
+
+.contact-box{max-width:500px;margin:0 auto;background:#fff;padding:30px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.08);text-align:center;}
+.contact-box p{margin-bottom:8px;}
+.contact-box .btn{margin-top:15px;}
+
+.home-footer{background:#2c3e50;color:#ecf0f1;text-align:center;padding:20px;}
+
+@media (max-width:600px){
+    .hero h1{font-size:1.8em;}
+    .section-title{font-size:1.6em;}
+}

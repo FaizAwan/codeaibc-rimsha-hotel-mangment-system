@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payments</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Payments</h1>
+        <form id="crudForm">
+            <label>Booking ID</label><input name="bookingId" required>
+            <label>Amount</label><input name="amount" type="number" required step="0.01">
+            <label>Date</label><input name="date" type="date" required>
+            <button type="submit">Save</button>
+        </form>
+        <div id="tableDiv"></div>
+        <button onclick="history.back()">Back</button>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

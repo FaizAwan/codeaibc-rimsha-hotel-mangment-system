@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guest Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dashboard-page">
+    <div class="container">
+        <h1>Guest Dashboard</h1>
+        <div class="dashboard">
+            <a href="bookings.html?action=add" data-target="bookings">Book a Room</a>
+            <a href="bookings.html?action=search" data-target="bookings">My Bookings</a>
+            <a href="services.html?action=add" data-target="services">Request Service</a>
+            <a href="payments.html?action=search" data-target="payments">View Payments</a>
+            <a href="report.html" data-target="report">Print My Report</a>
+        </div>
+        <button onclick="location.href='index.html'">Logout</button>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bookings</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bookings</h1>
+        <form id="crudForm">
+            <label>Guest ID</label><input name="guestId" required placeholder="use guest id from search">
+            <label>Room ID</label><input name="roomId" required placeholder="use room id from search">
+            <label>Date (YYYY-MM-DD)</label><input name="date" type="date" required>
+            <button type="submit">Save</button>
+        </form>
+        <div id="tableDiv"></div>
+        <button onclick="history.back()">Back</button>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>

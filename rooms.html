@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rooms</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Rooms</h1>
+        <form id="crudForm">
+            <label>Room Number</label><input name="roomNumber" required>
+            <label>Type</label><input name="type" required placeholder="Single, Double, Suite">
+            <label>Price per Night</label><input name="price" type="number" required>
+            <button type="submit">Save</button>
+        </form>
+        <div id="tableDiv"></div>
+        <button onclick="history.back()">Back</button>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
