@@ -388,6 +388,7 @@ td a:hover{color:var(--gold);}
     height:180px;
     object-fit:cover;
     border-bottom:3px solid var(--gold);
+    background:var(--cream);
 }
 .room-card h3{color:var(--navy);margin-bottom:8px;}
 .room-card .price{
@@ -418,6 +419,7 @@ td a:hover{color:var(--gold);}
     width:100%;
     height:170px;
     object-fit:cover;
+    background:var(--cream);
 }
 .gallery-item figcaption{
     padding:10px 14px;
