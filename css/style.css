@@ -274,6 +274,8 @@ td a:hover{color:var(--gold);}
     background:
         linear-gradient(135deg,rgba(20,33,61,0.92),rgba(29,47,85,0.85)),
         radial-gradient(circle at 20% 30%,rgba(201,162,39,0.35),transparent 50%);
+    background-size:cover;
+    background-position:center;
     color:#fff;
     padding:110px 20px;
     text-align:center;
@@ -370,20 +372,22 @@ td a:hover{color:var(--gold);}
 .room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;}
 .room-card{
     background:#fff;
-    padding:28px 24px;
+    padding:0 24px 28px;
     border-radius:var(--radius);
     border:1px solid var(--line);
     box-shadow:0 4px 14px rgba(20,33,61,0.06);
     position:relative;
+    overflow:hidden;
     transition:transform .2s ease, box-shadow .2s ease;
 }
 .room-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
-.room-card::before{
-    content:"";
-    position:absolute;
-    top:0;left:24px;
-    width:40px;height:3px;
-    background:var(--gold);
+.room-card .room-img{
+    display:block;
+    width:calc(100% + 48px);
+    margin:0 -24px 16px;
+    height:180px;
+    object-fit:cover;
+    border-bottom:3px solid var(--gold);
 }
 .room-card h3{color:var(--navy);margin-bottom:8px;}
 .room-card .price{
@@ -392,6 +396,35 @@ td a:hover{color:var(--gold);}
     margin-top:8px;
     font-size:1.1em;
     letter-spacing:0.3px;
+}
+
+/* Gallery */
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:18px;
+}
+.gallery-item{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:0 4px 14px rgba(20,33,61,0.06);
+    transition:transform .2s ease, box-shadow .2s ease;
+}
+.gallery-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.gallery-item img{
+    display:block;
+    width:100%;
+    height:170px;
+    object-fit:cover;
+}
+.gallery-item figcaption{
+    padding:10px 14px;
+    text-align:center;
+    color:var(--navy-2);
+    font-style:italic;
+    border-top:2px solid var(--gold);
 }
 
 .service-list{list-style:none;max-width:620px;margin:0 auto;padding:0;background:none;}
@@ -444,4 +477,5 @@ td a:hover{color:var(--gold);}
     .hero h1{font-size:2em;}
     .section-title{font-size:1.7em;}
     .section{padding:50px 18px;}
+    .gallery-item img{height:140px;}
 }

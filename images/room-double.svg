@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260">
+  <rect width="400" height="260" fill="#f7efe0"/>
+  <rect y="190" width="400" height="70" fill="#cdb98a"/>
+  <!-- Art frame -->
+  <rect x="150" y="30" width="100" height="70" fill="#c9a227"/>
+  <rect x="158" y="38" width="84" height="54" fill="#1d2f55"/>
+  <circle cx="200" cy="65" r="14" fill="#e8c968"/>
+  <!-- King bed -->
+  <rect x="60" y="120" width="280" height="60" rx="10" fill="#1d2f55"/>
+  <rect x="80" y="100" width="100" height="32" rx="10" fill="#faf7f0"/>
+  <rect x="200" y="100" width="100" height="32" rx="10" fill="#faf7f0"/>
+  <rect x="60" y="170" width="280" height="12" fill="#c9a227"/>
+  <rect x="70" y="182" width="12" height="18" fill="#2b2b2b"/>
+  <rect x="318" y="182" width="12" height="18" fill="#2b2b2b"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#1d2f55"/>
+  <!-- Pendant lights -->
+  <g stroke="#c9a227" stroke-width="2">
+    <line x1="150" y1="0" x2="150" y2="80"/>
+    <line x1="300" y1="0" x2="300" y2="100"/>
+    <line x1="450" y1="0" x2="450" y2="80"/>
+  </g>
+  <g fill="#e8c968">
+    <path d="M130 80 L170 80 L160 100 L140 100 Z"/>
+    <path d="M280 100 L320 100 L310 120 L290 120 Z"/>
+    <path d="M430 80 L470 80 L460 100 L440 100 Z"/>
+  </g>
+  <!-- Table -->
+  <rect x="120" y="230" width="360" height="16" rx="6" fill="#faf7f0"/>
+  <rect x="290" y="246" width="20" height="90" fill="#faf7f0"/>
+  <ellipse cx="300" cy="340" rx="90" ry="10" fill="#faf7f0"/>
+  <!-- Plate and glass -->
+  <circle cx="220" cy="222" r="22" fill="#e8c968"/>
+  <circle cx="220" cy="222" r="14" fill="#faf7f0"/>
+  <path d="M400 190 L414 224 L386 224 Z" fill="#c9a227"/>
+  <rect x="398" y="224" width="4" height="8" fill="#c9a227"/>
+  <!-- Spa leaf accents -->
+  <path d="M60 340 Q90 300 120 340 Q90 360 60 340" fill="#2e7d5b" opacity="0.8"/>
+  <path d="M520 330 Q550 290 580 330 Q550 350 520 330" fill="#2e7d5b" opacity="0.8"/>
+</svg>

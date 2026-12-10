@@ -14,6 +14,7 @@
             <a href="home.html" class="brand">🏨 Hotel Booking</a>
             <nav>
                 <a href="#rooms">Rooms</a>
+                <a href="#gallery">Gallery</a>
                 <a href="#services">Services</a>
                 <a href="#contact">Contact</a>
                 <a href="index.html" class="nav-login">Login</a>
@@ -21,8 +22,8 @@
         </div>
     </header>
 
-    <!-- Hero section -->
-    <section class="hero">
+    <!-- Hero section with lobby picture -->
+    <section class="hero" style="background-image: linear-gradient(135deg,rgba(20,33,61,0.88),rgba(29,47,85,0.80)), url('images/hero-lobby.svg');">
         <div class="hero-content">
             <h1>Welcome to Our Hotel</h1>
             <p>Comfortable rooms, friendly staff and easy online booking. Your perfect stay starts here.</p>
@@ -60,23 +61,26 @@
         </div>
     </section>
 
-    <!-- Rooms preview -->
+    <!-- Rooms preview with pictures -->
     <section class="section section-alt" id="rooms">
         <h2 class="section-title">Our Rooms</h2>
         <div class="room-grid">
             <article class="room-card">
+                <img class="room-img" src="images/room-single.svg" alt="Single room with a warm bed and lamp">
                 <h3>Single Room</h3>
                 <p>A compact and comfortable room for solo travellers.</p>
                 <p class="price">From $60 / night</p>
                 <a href="index.html" class="btn btn-small">Book Now</a>
             </article>
             <article class="room-card">
+                <img class="room-img" src="images/room-double.svg" alt="Double room with a king-size bed">
                 <h3>Double Room</h3>
                 <p>Spacious room with a king-size bed, ideal for couples.</p>
                 <p class="price">From $95 / night</p>
                 <a href="index.html" class="btn btn-small">Book Now</a>
             </article>
             <article class="room-card">
+                <img class="room-img" src="images/room-suite.svg" alt="Luxury suite with a city view">
                 <h3>Suite</h3>
                 <p>Luxury suite with a living area and a city view.</p>
                 <p class="price">From $180 / night</p>
@@ -85,8 +89,31 @@
         </div>
     </section>
 
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+            <figure class="gallery-item">
+                <img src="images/hero-lobby.svg" alt="Hotel exterior at night">
+                <figcaption>Hotel Exterior</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/restaurant-spa.svg" alt="Fine dining table">
+                <figcaption>Restaurant &amp; Spa</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/room-suite.svg" alt="Suite living area">
+                <figcaption>Suite Living Area</figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <img src="images/room-double.svg" alt="Double room">
+                <figcaption>Double Room</figcaption>
+            </figure>
+        </div>
+    </section>
+
     <!-- Services -->
-    <section class="section" id="services">
+    <section class="section section-alt" id="services">
         <h2 class="section-title">Hotel Services</h2>
         <ul class="service-list">
             <li>🍽️ In-room dining and restaurant</li>
@@ -98,7 +125,7 @@
     </section>
 
     <!-- Contact -->
-    <section class="section section-alt" id="contact">
+    <section class="section" id="contact">
         <h2 class="section-title">Contact Us</h2>
         <div class="contact-box">
             <p><strong>Address:</strong> 123 Main Street, City Center</p>
