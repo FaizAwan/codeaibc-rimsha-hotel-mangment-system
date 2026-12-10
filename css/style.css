@@ -429,6 +429,53 @@ td a:hover{color:var(--gold);}
     border-top:2px solid var(--gold);
 }
 
+/* Villas */
+.villa-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:22px;
+}
+.villa-card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    overflow:hidden;
+    box-shadow:0 4px 14px rgba(20,33,61,0.06);
+    transition:transform .2s ease, box-shadow .2s ease;
+    display:flex;
+    flex-direction:column;
+}
+.villa-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.villa-card img{
+    display:block;
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    background:var(--cream);
+    border-bottom:3px solid var(--gold);
+}
+.villa-body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1;}
+.villa-body h3{color:var(--navy);margin-bottom:4px;font-size:1.1em;}
+.villa-meta{font-size:0.88em;color:var(--muted);margin-bottom:8px;}
+.villa-badge{
+    display:inline-block;
+    align-self:flex-start;
+    background:var(--cream);
+    color:var(--navy-2);
+    font-size:0.78em;
+    padding:3px 10px;
+    border-radius:20px;
+    border:1px solid var(--gold);
+    margin-bottom:10px;
+    letter-spacing:0.3px;
+}
+.villa-body .price{
+    color:var(--gold);
+    font-weight:bold;
+    margin-top:auto;
+    font-size:1.05em;
+}
+
 .service-list{list-style:none;max-width:620px;margin:0 auto;padding:0;background:none;}
 .service-list li{
     background:#fff;
@@ -480,4 +527,5 @@ td a:hover{color:var(--gold);}
     .section-title{font-size:1.7em;}
     .section{padding:50px 18px;}
     .gallery-item img{height:140px;}
+    .villa-card img{height:140px;}
 }

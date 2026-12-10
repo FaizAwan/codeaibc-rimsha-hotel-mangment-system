@@ -14,6 +14,7 @@
             <a href="home.html" class="brand">🏨 Hotel Booking</a>
             <nav>
                 <a href="#rooms">Rooms</a>
+                <a href="#villas">Villas</a>
                 <a href="#gallery">Gallery</a>
                 <a href="#services">Services</a>
                 <a href="#contact">Contact</a>
@@ -26,10 +27,10 @@
     <section class="hero" style="background-image: linear-gradient(135deg,rgba(20,33,61,0.88),rgba(29,47,85,0.80)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1600&q=80');">
         <div class="hero-content">
             <h1>Welcome to Our Hotel</h1>
-            <p>Comfortable rooms, friendly staff and easy online booking. Your perfect stay starts here.</p>
+            <p>Comfortable rooms, private villas, friendly staff and easy online booking. Your perfect stay starts here.</p>
             <div class="hero-buttons">
                 <a href="index.html" class="btn btn-primary">Book a Room</a>
-                <a href="#rooms" class="btn btn-outline">Explore Rooms</a>
+                <a href="#villas" class="btn btn-outline">Explore Villas</a>
             </div>
         </div>
     </section>
@@ -89,8 +90,14 @@
         </div>
     </section>
 
+    <!-- 20 Villas -->
+    <section class="section" id="villas">
+        <h2 class="section-title">Our Villas</h2>
+        <div class="villa-grid" id="villaGrid"></div>
+    </section>
+
     <!-- Gallery with real photos -->
-    <section class="section" id="gallery">
+    <section class="section section-alt" id="gallery">
         <h2 class="section-title">Gallery</h2>
         <div class="gallery-grid">
             <figure class="gallery-item">
@@ -113,7 +120,7 @@
     </section>
 
     <!-- Services -->
-    <section class="section section-alt" id="services">
+    <section class="section" id="services">
         <h2 class="section-title">Hotel Services</h2>
         <ul class="service-list">
             <li>🍽️ In-room dining and restaurant</li>
@@ -125,7 +132,7 @@
     </section>
 
     <!-- Contact -->
-    <section class="section" id="contact">
+    <section class="section section-alt" id="contact">
         <h2 class="section-title">Contact Us</h2>
         <div class="contact-box">
             <p><strong>Address:</strong> 123 Main Street, City Center</p>
@@ -142,6 +149,49 @@
     <script>
         // Show current year in the footer
         document.getElementById('year').textContent = new Date().getFullYear();
+
+        // 20 villas – rendered from a list so the markup stays short
+        const villas = [
+            { name: 'Lakeside Villa',      beds: 3, view: 'Lake view',      price: 320 },
+            { name: 'Palm Grove Villa',    beds: 2, view: 'Garden view',    price: 240 },
+            { name: 'Sunset Cove Villa',   beds: 4, view: 'Sea view',       price: 410 },
+            { name: 'Ivory Hill Villa',    beds: 3, view: 'Hill view',      price: 290 },
+            { name: 'Olive Terrace Villa', beds: 2, view: 'Terrace',        price: 225 },
+            { name: 'Coral Bay Villa',     beds: 4, view: 'Beach access',   price: 445 },
+            { name: 'Cedar Retreat Villa', beds: 3, view: 'Forest view',    price: 275 },
+            { name: 'Marble Court Villa',  beds: 5, view: 'Pool view',      price: 520 },
+            { name: 'Jasmine Garden Villa',beds: 2, view: 'Garden view',    price: 210 },
+            { name: 'Harbor Light Villa',  beds: 3, view: 'Harbor view',    price: 335 },
+            { name: 'Golden Dune Villa',   beds: 4, view: 'Desert view',    price: 390 },
+            { name: 'Willow Creek Villa',  beds: 2, view: 'River view',     price: 230 },
+            { name: 'Azure Point Villa',   beds: 5, view: 'Sea view',       price: 560 },
+            { name: 'Maple Ridge Villa',   beds: 3, view: 'Mountain view',  price: 300 },
+            { name: 'Pearl Shore Villa',   beds: 4, view: 'Beach access',   price: 430 },
+            { name: 'Emerald Lawn Villa',  beds: 2, view: 'Garden view',    price: 215 },
+            { name: 'Crystal Pond Villa',  beds: 3, view: 'Lake view',      price: 310 },
+            { name: 'Royal Bloom Villa',   beds: 5, view: 'Pool view',      price: 605 },
+            { name: 'Sandstone Villa',     beds: 3, view: 'Desert view',    price: 285 },
+            { name: 'Velvet Sky Villa',    beds: 4, view: 'Rooftop terrace',price: 475 }
+        ];
+
+        const villaPhoto = 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80';
+        const villaFallback = 'images/room-suite.svg';
+
+        const grid = document.getElementById('villaGrid');
+        villas.forEach((v, i) => {
+            const card = document.createElement('article');
+            card.className = 'villa-card';
+            card.innerHTML = `
+                <img src="${villaPhoto}" alt="${v.name}" loading="lazy" onerror="this.onerror=null;this.src='${villaFallback}';">
+                <div class="villa-body">
+                    <span class="villa-badge">Villa ${String(i + 1).padStart(2, '0')}</span>
+                    <h3>${v.name}</h3>
+                    <p class="villa-meta">${v.beds} Bedrooms &middot; ${v.view}</p>
+                    <p class="price">From $${v.price} / night</p>
+                    <a href="index.html" class="btn btn-small">Book Villa</a>
+                </div>`;
+            grid.appendChild(card);
+        });
     </script>
 </body>
 </html>
