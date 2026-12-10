@@ -150,39 +150,54 @@
         // Show current year in the footer
         document.getElementById('year').textContent = new Date().getFullYear();
 
-        // 20 villas – rendered from a list so the markup stays short
-        const villas = [
-            { name: 'Lakeside Villa',      beds: 3, view: 'Lake view',      price: 320 },
-            { name: 'Palm Grove Villa',    beds: 2, view: 'Garden view',    price: 240 },
-            { name: 'Sunset Cove Villa',   beds: 4, view: 'Sea view',       price: 410 },
-            { name: 'Ivory Hill Villa',    beds: 3, view: 'Hill view',      price: 290 },
-            { name: 'Olive Terrace Villa', beds: 2, view: 'Terrace',        price: 225 },
-            { name: 'Coral Bay Villa',     beds: 4, view: 'Beach access',   price: 445 },
-            { name: 'Cedar Retreat Villa', beds: 3, view: 'Forest view',    price: 275 },
-            { name: 'Marble Court Villa',  beds: 5, view: 'Pool view',      price: 520 },
-            { name: 'Jasmine Garden Villa',beds: 2, view: 'Garden view',    price: 210 },
-            { name: 'Harbor Light Villa',  beds: 3, view: 'Harbor view',    price: 335 },
-            { name: 'Golden Dune Villa',   beds: 4, view: 'Desert view',    price: 390 },
-            { name: 'Willow Creek Villa',  beds: 2, view: 'River view',     price: 230 },
-            { name: 'Azure Point Villa',   beds: 5, view: 'Sea view',       price: 560 },
-            { name: 'Maple Ridge Villa',   beds: 3, view: 'Mountain view',  price: 300 },
-            { name: 'Pearl Shore Villa',   beds: 4, view: 'Beach access',   price: 430 },
-            { name: 'Emerald Lawn Villa',  beds: 2, view: 'Garden view',    price: 215 },
-            { name: 'Crystal Pond Villa',  beds: 3, view: 'Lake view',      price: 310 },
-            { name: 'Royal Bloom Villa',   beds: 5, view: 'Pool view',      price: 605 },
-            { name: 'Sandstone Villa',     beds: 3, view: 'Desert view',    price: 285 },
-            { name: 'Velvet Sky Villa',    beds: 4, view: 'Rooftop terrace',price: 475 }
-        ];
-
-        const villaPhoto = 'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80';
+        // Real photo URLs by villa type (Unsplash, free to use)
+        const photos = {
+            lake:     'https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&w=800&q=80',
+            sea:      'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80',
+            garden:   'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80',
+            hill:     'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
+            terrace:  'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80',
+            beach:    'https://images.unsplash.com/photo-1582610116397-edb318620f90?auto=format&fit=crop&w=800&q=80',
+            forest:   'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80',
+            pool:     'https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&fit=crop&w=800&q=80',
+            harbor:   'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=800&q=80',
+            desert:   'https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=800&q=80',
+            river:    'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=800&q=80',
+            mountain: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80',
+            rooftop:  'https://images.unsplash.com/photo-1600573472592-401b489a3cdc?auto=format&fit=crop&w=800&q=80'
+        };
         const villaFallback = 'images/room-suite.svg';
+
+        // 20 villas – each has its own real photo matching its view
+        const villas = [
+            { name: 'Lakeside Villa',       beds: 3, view: 'Lake view',       price: 320, photo: photos.lake },
+            { name: 'Palm Grove Villa',     beds: 2, view: 'Garden view',     price: 240, photo: photos.garden },
+            { name: 'Sunset Cove Villa',    beds: 4, view: 'Sea view',        price: 410, photo: photos.sea },
+            { name: 'Ivory Hill Villa',     beds: 3, view: 'Hill view',       price: 290, photo: photos.hill },
+            { name: 'Olive Terrace Villa',  beds: 2, view: 'Terrace',         price: 225, photo: photos.terrace },
+            { name: 'Coral Bay Villa',      beds: 4, view: 'Beach access',    price: 445, photo: photos.beach },
+            { name: 'Cedar Retreat Villa',  beds: 3, view: 'Forest view',     price: 275, photo: photos.forest },
+            { name: 'Marble Court Villa',   beds: 5, view: 'Pool view',       price: 520, photo: photos.pool },
+            { name: 'Jasmine Garden Villa', beds: 2, view: 'Garden view',     price: 210, photo: photos.garden },
+            { name: 'Harbor Light Villa',   beds: 3, view: 'Harbor view',     price: 335, photo: photos.harbor },
+            { name: 'Golden Dune Villa',    beds: 4, view: 'Desert view',     price: 390, photo: photos.desert },
+            { name: 'Willow Creek Villa',   beds: 2, view: 'River view',      price: 230, photo: photos.river },
+            { name: 'Azure Point Villa',    beds: 5, view: 'Sea view',        price: 560, photo: photos.sea },
+            { name: 'Maple Ridge Villa',    beds: 3, view: 'Mountain view',   price: 300, photo: photos.mountain },
+            { name: 'Pearl Shore Villa',    beds: 4, view: 'Beach access',    price: 430, photo: photos.beach },
+            { name: 'Emerald Lawn Villa',   beds: 2, view: 'Garden view',     price: 215, photo: photos.garden },
+            { name: 'Crystal Pond Villa',   beds: 3, view: 'Lake view',       price: 310, photo: photos.lake },
+            { name: 'Royal Bloom Villa',    beds: 5, view: 'Pool view',       price: 605, photo: photos.pool },
+            { name: 'Sandstone Villa',      beds: 3, view: 'Desert view',     price: 285, photo: photos.desert },
+            { name: 'Velvet Sky Villa',     beds: 4, view: 'Rooftop terrace', price: 475, photo: photos.rooftop }
+        ];
 
         const grid = document.getElementById('villaGrid');
         villas.forEach((v, i) => {
             const card = document.createElement('article');
             card.className = 'villa-card';
             card.innerHTML = `
-                <img src="${villaPhoto}" alt="${v.name}" loading="lazy" onerror="this.onerror=null;this.src='${villaFallback}';">
+                <img src="${v.photo}" alt="${v.name}" loading="lazy" onerror="this.onerror=null;this.src='${villaFallback}';">
                 <div class="villa-body">
                     <span class="villa-badge">Villa ${String(i + 1).padStart(2, '0')}</span>
                     <h3>${v.name}</h3>
